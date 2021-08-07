@@ -1,0 +1,1 @@
+This milestone focused on managing Candidates and Applications.
