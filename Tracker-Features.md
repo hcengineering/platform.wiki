@@ -21,4 +21,4 @@
 # Settings
 # Profile management
 # New issue
-* [x] - <New Issue>
+* [x] - [New Issue](Tracker:New Issue)
