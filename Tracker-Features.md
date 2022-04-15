@@ -31,7 +31,7 @@
 4. [ ] Upcoming
 5. [x] Board
 
-## [ ] Issue Editor
+## Issue Editor
 * [ ] Basic issue editor
 * [ ] Properties panel
 * [ ] Context menu
