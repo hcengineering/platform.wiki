@@ -18,7 +18,12 @@
 5. [x] Board
 
 # Projects
+
 # Settings
-# Profile management
+## Workflow management
+* [ ] Add new status
+* [ ] Edit existing status
+* [ ] Default status for category
+
 # New issue
 * [x] - [[New Issue|Tracker:NewIssue]]
