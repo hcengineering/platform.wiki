@@ -24,7 +24,7 @@
 * Link previews
 
 ## Files
-* File browser - https://github.com/hcengineering/anticrm/issues/1407
+* File browser - https://github.com/hcengineering/anticrm/issues/1407 - In progress
 * Download files
 * Upload file
 * Attach exist file
