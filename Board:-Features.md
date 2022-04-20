@@ -23,6 +23,7 @@
 * Description
 * Checklists
 * Watching
+* Notifications
 ### Presenters
 * Dates
 * Labels
