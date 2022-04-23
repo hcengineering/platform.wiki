@@ -1,13 +1,13 @@
 ## Direct messages
-* Direct messages
+* Direct messages - done
 * Group direct messages
 * DMs special
 
-## Members - https://github.com/hcengineering/anticrm/issues/1406
-* Channel browser
+## Members
+* Channel browser - done
 * Invite members
-* Leave channel
-* Archive channel
+* Leave channel - done
+* Archive channel - done
 * Guests
 * Permissions
 
@@ -24,7 +24,7 @@
 * Link previews
 
 ## Files
-* File browser - https://github.com/hcengineering/anticrm/issues/1407 - In progress
+* File browser - done
 * Download files
 * Upload file
 * Attach exist file
