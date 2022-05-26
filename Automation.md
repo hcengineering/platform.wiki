@@ -33,7 +33,6 @@
 # Cascade
 Adding cards to perform an action on by rules
 
-For first / last / each card linked in the attachments
 TBA
 
 # Actions
