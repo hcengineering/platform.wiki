@@ -28,6 +28,11 @@ Checklist with Particular name added / removed to / from any card by me / anyone
 Checklist with Particular name / All checklists / Any checklist is / are checked / unchecked by me / anyone except me / anyone
 Checklist Item with particular name / Any Checklist Item is checked / unchecked in Checklist with Particular name by me / anyone except me / anyone (You can use the {checklistitemname} [variable](https://help.trello.com/article/1157-variables) to use the item name in the actions following this trigger.)
 Checklist Item is added / removed to / from Checklist with Particular name / Any Checklist by me / anyone except me / anyone (You can use the {checklistitemname} [variable](https://help.trello.com/article/1157-variables) to use the item name in the actions following this trigger.)
+# Cascade
+Adding cards to perform an action on by rules
+
+For first / last / each card linked in the attachments
+TBA
 
 # Actions
 ## Add / Remove / Move
@@ -43,3 +48,22 @@ Set Due Date
 Move Due Date (e.g. next day / next Monday etc)
 Move Due Date date by the same amount of time (This is typically used with the trigger 'when the due date is moved in a card' and a cascading action that finds another card.)
 ## Checklists
+
+## Members
+Join / Leave
+Subscribe / Unsibscribe
+Add a member to a card with Particular name
+
+## Content
+Update name / description
+Add comment
+Post notification [email]
+Update custom fields
+
+## Sort
+Supports sort by several fields setting asc / desc order
+
+## Tracker
+Create an issue
+## Chunter
+Post a comment with Particular text in Particular channel in Particular workspace
