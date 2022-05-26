@@ -1,6 +1,7 @@
 # Action triggers
 Action (a button / a context menu)
 Scheduled date time (e.g. every day / every Monday)
+Particular period before due date (e.g. a day before at particular time, Monday before at particular time)
 Object changes
 Move
 Card created / moved / copied to/from Board
@@ -30,9 +31,15 @@ Checklist Item is added / removed to / from Checklist with Particular name / Any
 
 # Actions
 ## Add / Remove / Move
-Create a new card with Particular name [Particular description, Checklist copied from Particular card, Particular Labels, Particular members, Particular due date] in List with Particular name [on Board with Particular name]
+Create a new card with Particular name [ + Particular description, + Checklist copied from Particular card and renamed, Particular Labels, Particular members, Particular due date] in List with Particular name [on Board with Particular name]
 Move / Copy card at top / bottom of the List with Particular name [in Board with Particular name]
 Move card on the top / bottom of the same List / previous List / next List
 Archive / Unarchive card 
 Add a Particular label
 Remove Due Date / Start Date / Cover / All Lables / All Checklists / All Members
+## Dates
+Make card Completed / Incompleted
+Set Due Date
+Move Due Date (e.g. next day / next Monday etc)
+Move Due Date date by the same amount of time (This is typically used with the trigger 'when the due date is moved in a card' and a cascading action that finds another card.)
+## Checklists
