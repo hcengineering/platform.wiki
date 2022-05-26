@@ -1,4 +1,4 @@
-Action trigger:
+# Action triggers
 Action (a button / a context menu)
 Scheduled date time (e.g. every day / every Monday)
 Object changes
@@ -28,4 +28,11 @@ Checklist with Particular name / All checklists / Any checklist is / are checked
 Checklist Item with particular name / Any Checklist Item is checked / unchecked in Checklist with Particular name by me / anyone except me / anyone (You can use the {checklistitemname} [variable](https://help.trello.com/article/1157-variables) to use the item name in the actions following this trigger.)
 Checklist Item is added / removed to / from Checklist with Particular name / Any Checklist by me / anyone except me / anyone (You can use the {checklistitemname} [variable](https://help.trello.com/article/1157-variables) to use the item name in the actions following this trigger.)
 
-
+# Actions
+## Add / Remove / Move
+Create a new card with Particular name [Particular description, Checklist copied from Particular card, Particular Labels, Particular members, Particular due date] in List with Particular name [on Board with Particular name]
+Move / Copy card at top / bottom of the List with Particular name [in Board with Particular name]
+Move card on the top / bottom of the same List / previous List / next List
+Archive / Unarchive card 
+Add a Particular label
+Remove Due Date / Start Date / Cover / All Lables / All Checklists / All Members
