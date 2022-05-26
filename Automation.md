@@ -2,7 +2,7 @@
 * Action triggered by user (a button / a context menu)
 * Scheduled date time (e.g. every day / every Monday)
 * Particular period before due date (e.g. a day before at particular time, Monday before at particular time)
-* Object changes
+* Object changes (triggers)
 
 ## Object changes
 ### Move
