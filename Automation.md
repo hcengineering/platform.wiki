@@ -1,3 +1,15 @@
+# Issues
+One automation item can contain one trigger, but several actions to perform on it.
+
+Move date field means updating it from current value, e.g. moving date value by 1 day would mean to update it to <current value + 1 date>.
+
+Sorting  or Setting to the top / bottom of the list would required recalculating ranks on server.
+
+Verify triggering is only once.
+For example, rule is when the name contains some particular text, then a user updates the name again containing the same text, we should not trigger the action.
+
+Values validation (??)
+
 # Action triggers
 * Action triggered by user (a button / a context menu)
 * Scheduled date time (e.g. every day / every Monday)
@@ -6,7 +18,7 @@
 
 ## Object changes
 ### Move
-* Card created / moved / copied to/from Board
+* Card created / moved / copied to / from Board
 * Card created / moved / copied to/from List
 * Card archived / unarchived
 * List created / moved / renamed to / from Board
