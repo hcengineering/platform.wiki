@@ -4,6 +4,23 @@
 3. Based on target class and its attributes supporting Automation render tabs (Move, Add, Remove, Dates, Fields, Custom Fields, Sort, Chunter, Tracker etc), each tab contains several commands which could be added to the trigger (Update/ Sort etc).
 4. Add commands and Save automation
 
+# Design
+## Automation commands
+![Screenshot from 2022-06-09 00-49-22](https://user-images.githubusercontent.com/8220420/172683866-1cfd85b8-0179-4708-9f44-e39b6cf95721.jpg)
+
+## Automation object
+- target class
+- trigger
+- fetch query
+- list of Automation Commands to execute
+
+## Commands
+### Based on target class
+![Screenshot from 2022-06-09 00-53-09](https://user-images.githubusercontent.com/8220420/172684395-1d53eb0d-d9ca-4c68-a24c-b3e69359925c.jpg)
+### Based on attribute class
+![Screenshot from 2022-06-09 00-54-50](https://user-images.githubusercontent.com/8220420/172684648-e3a38f4a-42f9-43bd-9a58-7c23ff2d4329.jpg)
+
+
 # Issues
 One automation item can contain one trigger, but several actions to perform on it.
 
