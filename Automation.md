@@ -2,7 +2,8 @@
 1. Select target class for automation from dropdown (Card, Space, Board etc).
 2. Select trigger.
 3. Based on target class and its attributes supporting Automation render tabs (Move, Add, Remove, Dates, Fields, Custom Fields, Sort, Chunter, Tracker etc), each tab contains several commands which could be added to the trigger (Update/ Sort etc).
-4. Add commands and Save automation
+4. For attribute based commands, select attribute from drop down and configure command.
+5. Add commands and Save automation
 
 # Design
 ## Automation commands
