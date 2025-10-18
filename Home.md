@@ -1,4 +1,6 @@
-Welcome to the Anticrm wiki!
+Welcome to the Huly wiki!
+
+# Information posts
 
 # Howtos
 
