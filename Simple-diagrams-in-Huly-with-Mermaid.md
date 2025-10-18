@@ -43,7 +43,7 @@ For example, let's add a Gantt chart to show how we plan to solve the problem an
 
 If we need larger-scale planning with better visualization, that's no problem. Huly's Documents module, as well as the Cards module currently in active development, also fully support embedding diagrams in content.
 
-<img width="1291" height="761" alt="006_gantt_in_doc" src="https://github.com/user-attachments/assets/71473abe-6b4c-49a7-b4bb-6a266aaaafad" />
+<img alt="006_gantt_in_doc" src="https://github.com/user-attachments/assets/71473abe-6b4c-49a7-b4bb-6a266aaaafad" />
 
 The advantage of working with diagrams in documents is the ability to view on a wide screen, better context, and the ability to easily share your plans with someone else, whether it's a colleague, manager, or client. Diagrams help convey information without unnecessary words.
 
